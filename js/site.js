@@ -27,3 +27,14 @@
   var y = document.querySelectorAll("[data-year]");
   for (var n = 0; n < y.length; n++) y[n].textContent = new Date().getFullYear();
 })();
+
+// Email link: on a computer it opens a new Gmail message addressed to Andrew (in a new tab).
+// On phones and tablets it uses mailto instead, which opens the visitor's mail app (usually the Gmail app).
+(function () {
+  if (!window.matchMedia("(pointer: coarse)").matches) return;
+  var links = document.querySelectorAll("a.email-link[data-mailto]");
+  for (var n = 0; n < links.length; n++) {
+    links[n].href = links[n].getAttribute("data-mailto");
+    links[n].removeAttribute("target");
+  }
+})();
