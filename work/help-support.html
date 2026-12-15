@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help &amp; Support System: support tickets from request to resolved · Andrew Onyegbule</title>
+  <meta name="description" content="Case study (in progress): a help and support system where customers report a problem in one form and support teams track every ticket to resolution. Designed by Andrew Onyegbule.">
+  <meta property="og:title" content="Help &amp; Support System case study · Andrew Onyegbule">
+  <meta property="og:description" content="One form for customers, one workspace for the support team, and a clear history for every ticket.">
+  <meta property="og:image" content="../images/helpdesk/overview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C0EB75'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23191D21'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body class="cs-helpdesk">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html" aria-label="Andrew Onyegbule, home">
+        <span class="monogram" aria-hidden="true">A</span>
+        <span class="name">Andrew Onyegbule</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Cover -->
+    <section class="cs-cover">
+      <div class="wrap">
+        <a class="crumb" href="../index.html#work"><span aria-hidden="true">←</span> All case studies</a>
+        <span class="cs-label">Help &amp; Support System · Web app · In progress</span>
+        <h1>From "something's broken" to resolved, with nothing lost in between</h1>
+        <p class="summary">A help and support system with two sides: a simple form where customers report a problem and get a ticket ID, and a workspace where the support team sorts, answers and resolves every ticket, with the full history in one place.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Product designer: UX and UI</dd></div>
+          <div><dt>Status</dt><dd>Early stage: core screens designed</dd></div>
+          <div><dt>Tools</dt><dd>Figma</dd></div>
+          <div><dt>Design file</dt><dd><a href="https://www.figma.com/design/HnJgHGDPduTRRgrN09NmjB/Andrew-s-Portfolio?node-id=2408-5913" target="_blank" rel="noopener">View in Figma ↗</a></dd></div>
+        </dl>
+        <div class="project" style="margin-top:40px"><div class="panel tint-helpdesk" style="aspect-ratio:16/9"><div class="mock"><div class="browser" style="width:84%;margin-right:14%">
+          <img src="../images/helpdesk/card.jpg" alt="Support Tickets dashboard: totals for open, in progress and resolved tickets above a searchable, filterable list" width="1300" height="813"></div>
+          <div class="phone"><img src="../images/helpdesk/phone-form.jpg" alt="Customer support request form on a phone" width="430" height="1032"></div></div></div></div>
+      </div>
+    </section>
+
+    <div class="wrap narrow">
+      <!-- 2. At a glance -->
+      <section class="cs-section" aria-labelledby="glance">
+        <h2 id="glance" class="visually-hidden">At a glance</h2>
+        <div class="glance">
+          <div><h3>Problem</h3><p>Support requests arrive by email, chat and phone. Details go missing, customers repeat themselves, and nobody can see what has already been tried.</p></div>
+          <div><h3>Solution</h3><p>One request form that captures the right details up front, and one workspace where every ticket has a status, a priority, an owner and a history.</p></div>
+          <div><h3>Status</h3><p>Early stage: the customer form, confirmation, ticket list, ticket detail and resolved view are designed.</p></div>
+        </div>
+      </section>
+
+      <!-- 3. Problem -->
+      <section class="cs-section reveal">
+        <span class="num">The problem</span>
+        <h2>Support breaks down between the customer and the team</h2>
+        <p>Imagine this: Andrew can't log in. Every attempt sends him back to the sign-in page. He emails support, then sends a chat message, then calls. Each time he explains it again, and each time someone asks if he's cleared his browser cache. He has, three times.</p>
+        <p>On the other side, the support team can't tell which messages are about the same problem, which are urgent, or who is already working on them. The fix happens eventually, but the customer is never sure anyone is listening.</p>
+        <blockquote>How might we make it easy for a customer to report a problem once, and easy for a support team to see, prioritise and resolve it without losing the story?</blockquote>
+
+        <h3>Two sides, two jobs</h3>
+        <div class="table-scroll">
+          <table class="simple">
+            <thead><tr><th>Person</th><th>Wants</th><th>Gets in the way</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Customer</strong></td><td>Report the problem once and know it's being handled</td><td>Repeating themselves across channels; no reference to follow up with</td></tr>
+              <tr><td><strong>Support agent</strong></td><td>See what's urgent, everything the customer said, and what's been tried</td><td>Details scattered across email and chat; no shared status</td></tr>
+              <tr><td><strong>Support lead</strong></td><td>Know how many tickets are open and how fast the team responds</td><td>No overview of volume, response time or satisfaction</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 4. Flow -->
+      <section class="cs-section reveal">
+        <span class="num">User flow</span>
+        <h2>One ticket, from request to resolved</h2>
+        <ol class="flow" aria-label="Main journey">
+          <li>Customer submits the form</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Ticket ID + email sent</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Ticket auto-sorted by category and priority</li><li class="arrow" aria-hidden="true">→</li>
+          <li class="decide">Agent investigates and replies</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Marked resolved, history kept</li>
+        </ol>
+      </section>
+
+      <!-- 5. Key decisions -->
+      <section class="cs-section reveal">
+        <span class="num">Key decisions</span>
+        <h2>Choices that shaped the design</h2>
+
+        <div class="decision">
+          <h3>1. Ask for the right details once</h3>
+          <dl>
+            <dt>Chosen</dt><dd>The form asks for an issue category, a short summary, a description and optional attachments (screenshots, logs), then gives a ticket ID straight away.</dd>
+            <dt>Why</dt><dd>Most back-and-forth in support is asking for details the customer could have given at the start. A ticket ID gives them something to quote instead of starting over.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>2. Status and priority you can scan</h3>
+          <dl>
+            <dt>Chosen</dt><dd>The ticket list shows totals at the top (open, in progress, resolved) and a status and priority tag on every row, with search and filters by status, source, category and priority.</dd>
+            <dt>Why</dt><dd>An agent starting a shift needs to see what's urgent in seconds, not read every ticket.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>3. The whole story on one page</h3>
+          <dl>
+            <dt>Chosen</dt><dd>Each ticket shows the customer's own words, their attachments, the ticket details, a quick email reply box and an activity history of every step taken.</dd>
+            <dt>Why</dt><dd>Anyone picking up the ticket can see what's been tried, so the customer never has to explain it again.</dd>
+          </dl>
+        </div>
+      </section>
+
+      <!-- 6. Design -->
+      <section class="cs-section reveal">
+        <span class="num">Design so far</span>
+        <h2>Calm screens for stressful moments</h2>
+        <p>The customer side is a focused dark form with one job. The team side is light, quiet and dense with information, using colour only for status and priority.</p>
+        <div class="phones-row" style="grid-template-columns:1fr 1fr;max-width:480px">
+          <figure><img src="../images/helpdesk/phone-form.jpg" alt="Support request form: name, email, issue category, short summary, description and attachments" width="430" height="1032" loading="lazy"><figcaption>Customer: report it once</figcaption></figure>
+          <figure><img src="../images/helpdesk/phone-submitted.jpg" alt="Request submitted, with ticket ID TK-1042 and a link to view the request" width="430" height="1032" loading="lazy"><figcaption>Instant ticket ID</figcaption></figure>
+        </div>
+        <div class="gallery">
+          <figure class="wide"><img src="../images/helpdesk/tickets.jpg" alt="Support Tickets dashboard with totals, search, filters and a list of tickets with status and priority" width="1300" height="1376" loading="lazy"><figcaption>Team: every ticket, what's urgent and what's waiting.</figcaption></figure>
+          <figure><img src="../images/helpdesk/ticket-detail.jpg" alt="Ticket detail: problem description, attachments, ticket metadata, quick email reply and activity history" width="1300" height="1291" loading="lazy"><figcaption>Ticket detail, with a quick reply by email.</figcaption></figure>
+          <figure><img src="../images/helpdesk/ticket-resolved.jpg" alt="Resolved ticket with a banner showing who resolved it and when, and the full activity history" width="1300" height="1112" loading="lazy"><figcaption>Resolved, with the full history kept.</figcaption></figure>
+        </div>
+      </section>
+
+      <!-- 7. Next -->
+      <section class="cs-section reveal">
+        <span class="num">What I'd do next</span>
+        <h2>Where this goes next</h2>
+        <ul>
+          <li>Design the customer's "View my request" page, so they can check progress without emailing.</li>
+          <li>Add assigning tickets to agents and internal notes the customer can't see.</li>
+          <li>Design the empty, loading and error states, and test the form with real customers.</li>
+        </ul>
+        <p class="todo">Add who this was for (a client, a brief or a personal project) and what you'd like to learn from it.</p>
+      </section>
+
+      <div class="next">
+        <div>
+          <span>Next case study</span>
+          <h2>Kandid</h2>
+        </div>
+        <a class="btn btn-dark" href="kandid.html">Read Kandid <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="page-footer" id="contact">
+    <div class="inner">
+      <div class="actions">
+        <a class="btn btn-dark" href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/your-profile" rel="noopener">LinkedIn</a>
+      </div>
+      <p style="margin:0">✉ <a href="mailto:your-email@example.com">your-email@example.com</a> · © <span data-year>2026</span> Andrew Onyegbule</p>
+    </div>
+  </footer>
+  <a class="to-top" href="#main" aria-label="Back to top">↑</a>
+  <script src="../js/site.js" defer></script>
+</body>
+</html>

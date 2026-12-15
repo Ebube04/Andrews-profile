@@ -30,6 +30,7 @@
 .cs-kandid { --accent: #0e7090; --tint: #e2f0f5; }
 .cs-venuespot { --accent: #b03d0c; --tint: #fbeee6; }
 .cs-errandflow { --accent: #2433c9; --tint: #e9ecfd; }
+.cs-helpdesk { --accent: #3f4a5a; --tint: #eceef2; }
 .cs-releaf { --accent: #1b5e3b; --tint: #e7f4ec; }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -163,6 +164,8 @@ a:hover { color: var(--ink); }
 .tint-errandflow { --tint: #e9ecfd; background: #e9ecfd !important; }
 .label-venuespot { color: #b03d0c; }
 .label-errandflow { color: #2433c9; }
+.tint-helpdesk { --tint: #eceef2; background: #eceef2 !important; }
+.label-helpdesk { color: #3f4a5a; }
 .project h3 .ext { font-size: .7em; color: var(--muted); }
 
 /* ---------- Device mockups (CSS only) ---------- */
