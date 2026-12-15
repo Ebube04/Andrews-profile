@@ -37,7 +37,7 @@ Scope: portfolio and case study pages. Your other saved profile (Rallyo Club) st
 - Each project brings its own colour: a soft tint behind its mockups and a darker shade for its label
   and section eyebrows (teal for Anchor, rust for Last Cup Cafe).
 - Colour is used for meaning and identity per project, never decoration.
-- Your adaptation: lime #C0EB75 stays as your personal mark (logo, hero photo frame), used as a fill only.
+- Your adaptation: blue #2563EB is your personal mark (logo, your name in the hero, the backdrop behind your photo, the Contact and Resume buttons). It comes from your own "Main portfolio design" in Figma (Dec 2026), replacing the earlier lime. Use it sparingly; black stays the text and button colour elsewhere.
 
 ### Shape and depth
 - Panels 48 px radius, image cards 24 px, buttons 10–12 px (soft rectangles, not pills), photos 14 px.

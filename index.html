@@ -10,7 +10,7 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="images/kandid/5-kandids-picks-after.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C0EB75'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23191D21'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23FFFFFF'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
@@ -28,8 +28,8 @@
       <nav class="nav" aria-label="Main">
         <a href="#work">Work</a>
         <a href="#about">About</a>
-        <a href="#contact">Contact</a>
         <a href="cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+        <a class="nav-cta" href="#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -41,7 +41,7 @@
         <div class="hero-panel panel-down">
           <h1 class="hi">Hi,
             <span class="face photo" aria-hidden="true"></span>
-            I'm Andrew!</h1>
+            <span>I'm <span class="blue">Andrew</span>!</span><svg class="doodle tl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 9l5 3M7 3l3 6M13 2l.5 6"/></svg><svg class="doodle br" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 9l5 3M7 3l3 6M13 2l.5 6"/></svg></h1>
           <p class="lead">A computer science graduate who spent years in IT support watching people fight their software. Now I design products for riders, recruiters and small businesses across Nigeria, and I build what I design.</p>
           <a class="scroll-cue" href="#work" aria-label="Scroll to case studies">↓</a>
         </div>
@@ -151,6 +151,24 @@
               </div>
             </article>
 
+            <article class="project reveal">
+              <div class="panel tint-quarters">
+                <div class="mock">
+                  <div class="browser" style="width:84%;margin-right:14%">
+                    <img src="images/quarters/overview.jpg" alt="Quarters inventory: totals for all, assigned, unassigned and low-stock items above a list of company laptops" width="1300" height="846" loading="lazy">
+                  </div>
+                  <div class="phone">
+                    <img src="images/quarters/asset-activity.jpg" alt="An employee's laptop history on a phone: assigned, issue reported, repaired, re-assigned" width="430" height="1032" loading="lazy">
+                  </div>
+                </div>
+              </div>
+              <div class="body">
+                <span class="label label-quarters">Web app · Internal tool</span>
+                <h3><a href="work/quarters.html">Quarters</a></h3>
+                <p>Company asset management: admins see who has which laptop and what's low in stock, and employees report a faulty device in a few taps</p>
+              </div>
+            </article>
+
             <article class="project soon reveal">
               <div class="panel">
                 <p><strong>In progress</strong>Designing for how Nigerians move and save money</p>
@@ -184,9 +202,9 @@
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="contact-panel">
       <span class="label">Hiring a junior product designer?</span>
-      <h2 id="contact-title">Let's connect!</h2>
+      <h2 id="contact-title">Let's <span class="blue">connect!</span></h2>
       <div class="actions">
-        <a class="btn btn-dark" href="cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+        <a class="btn btn-primary" href="cv/Andrew-Onyegbule-CV.pdf">Resume</a>
         <a class="btn btn-outline" href="https://www.linkedin.com/in/your-profile" rel="noopener">LinkedIn</a>
       </div>
       <p class="small">✉ <a href="mailto:your-email@example.com">your-email@example.com</a> · Lagos, Nigeria · Open to remote</p>

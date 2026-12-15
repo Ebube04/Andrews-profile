@@ -12,6 +12,7 @@ recruiters and small businesses across Nigeria, and I build what I design.
 | **ReLeaf** | Recycling pickup you can book in under three minutes | [Case study](work/releaf.html) |
 | **VenueSpot** | Finding and booking event venues | [Case study](work/venuespot.html) · [Figma](https://www.figma.com/design/RW2h2LKfhlMa3vpTw3lVlC/My-Portfolio?node-id=15-448) |
 | **Help & Support System** | Support tickets from request to resolved (early stage) | [Case study](work/help-support.html) · [Figma](https://www.figma.com/design/HnJgHGDPduTRRgrN09NmjB/Andrew-s-Portfolio?node-id=2408-5913) |
+| **Quarters** | Company asset management: who has which laptop, stock, history and issue reports | [Case study](work/quarters.html) · [Figma](https://www.figma.com/design/HnJgHGDPduTRRgrN09NmjB/Andrew-s-Portfolio?node-id=0-1) |
 | **ErrandFlow** | A daily planner for errands and routes across the city | [Case study](work/errandflow.html) · [Figma](https://www.figma.com/design/HnJgHGDPduTRRgrN09NmjB/Andrew-s-Portfolio?node-id=3034-3848) |
 
 ## How it's built
@@ -21,7 +22,7 @@ The style rules the site follows are written down in [TASTE.md](TASTE.md).
 
 ```
 ├── index.html            Homepage: hero, case study cards, About, Contact
-├── work/                 One page per case study (Meterz, Kandid, ReLeaf, VenueSpot, ErrandFlow, Help & Support)
+├── work/                 One page per case study (Meterz, Kandid, ReLeaf, VenueSpot, ErrandFlow, Help & Support, Quarters)
 ├── 404.html              Sends lost visitors home
 ├── css/site.css          All styles; design tokens and project colours at the top
 ├── js/site.js            Fade-ups on scroll (off with "reduce motion"), back-to-top, footer year

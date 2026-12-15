@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quarters: company asset management · Andrew Onyegbule</title>
+  <meta name="description" content="Case study: Quarters helps admins track every laptop, charger and monitor the company owns, and lets employees see and report problems with the assets assigned to them. Designed by Andrew Onyegbule.">
+  <meta property="og:title" content="Quarters case study · Andrew Onyegbule">
+  <meta property="og:description" content="Know who has which laptop, what's in stock and what needs repair, in one place.">
+  <meta property="og:image" content="../images/quarters/overview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23FFFFFF'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body class="cs-quarters">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html" aria-label="Andrew Onyegbule, home">
+        <span class="monogram" aria-hidden="true">A</span>
+        <span class="name">Andrew Onyegbule</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Cover -->
+    <section class="cs-cover">
+      <div class="wrap">
+        <a class="crumb" href="../index.html#work"><span aria-hidden="true">←</span> All case studies</a>
+        <span class="cs-label">Quarters · Web app · Internal tool</span>
+        <h1>Knowing who has which laptop, without a spreadsheet hunt</h1>
+        <p class="summary">An asset management system for companies. Admins track every laptop, charger and monitor, who it's assigned to and what's in stock. Employees see the assets assigned to them, follow their history and report problems in a few taps.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Product designer: UX and UI</dd></div>
+          <div><dt>Timeline</dt><dd class="todo" style="margin:0;padding:6px 10px;font-size:14px">how long it took</dd></div>
+          <div><dt>Tools</dt><dd>Figma</dd></div>
+          <div><dt>Design file</dt><dd><a href="https://www.figma.com/design/HnJgHGDPduTRRgrN09NmjB/Andrew-s-Portfolio?node-id=0-1" target="_blank" rel="noopener">View in Figma ↗</a></dd></div>
+        </dl>
+        <div class="project" style="margin-top:40px"><div class="panel tint-quarters" style="aspect-ratio:16/9"><div class="mock"><div class="browser" style="width:92%">
+          <img src="../images/quarters/overview.jpg" alt="Quarters inventory overview: totals for all, assigned, unassigned and low-stock items above a list of laptops with their status" width="1300" height="846"></div></div></div></div>
+      </div>
+    </section>
+
+    <div class="wrap narrow">
+      <!-- 2. At a glance -->
+      <section class="cs-section" aria-labelledby="glance">
+        <h2 id="glance" class="visually-hidden">At a glance</h2>
+        <div class="glance">
+          <div><h3>Problem</h3><p>Company laptops and accessories are tracked in spreadsheets and memory. Nobody knows quickly who has what, what's in stock or what's broken.</p></div>
+          <div><h3>Solution</h3><p>An admin inventory with live totals and a full history for every item, and an employee portal to see your assets and report issues.</p></div>
+          <div><h3>Result</h3><p>Designed end to end: account activation, admin inventory (four views) and the employee side, from "my assets" to "issue reported".</p></div>
+        </div>
+      </section>
+
+      <!-- 3. Problem and users -->
+      <section class="cs-section reveal">
+        <span class="num">The problem</span>
+        <h2>Equipment goes missing in plain sight</h2>
+        <p>Imagine this: a new hire starts on Monday and needs a laptop. The IT admin checks a spreadsheet that was last updated two months ago. It says there are three spare ThinkPads. There's one, and its battery doesn't charge. Meanwhile, someone who left in March still has a monitor nobody remembers giving them.</p>
+        <p>The equipment is expensive, but the information about it is scattered: who has each item, when it was issued, whether it's been repaired, and what needs reordering.</p>
+        <blockquote>How might we give admins a clear, live picture of every company asset, and give employees an easy way to see and report on what they've been given?</blockquote>
+
+        <h3>Who it's for</h3>
+        <div class="table-scroll">
+          <table class="simple">
+            <thead><tr><th>Person</th><th>Wants</th><th>Gets in the way</th></tr></thead>
+            <tbody>
+              <tr><td><strong>IT or operations admin</strong></td><td>Know what's in stock, who has what, and what to reorder</td><td>Out-of-date spreadsheets; no history of who had an item before</td></tr>
+              <tr><td><strong>Employee</strong></td><td>See what they're responsible for and get broken things fixed</td><td>No record of what they were given; reporting a fault means chasing someone</td></tr>
+              <tr><td><strong>Manager</strong></td><td>Know their team has the equipment it needs</td><td>No overview by department</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 4. Research -->
+      <section class="cs-section reveal">
+        <span class="num">Research</span>
+        <h2>What tracking by spreadsheet gets wrong</h2>
+        <ol class="insights">
+          <li><strong>It's always out of date.</strong> Updates depend on one person remembering, so the totals can't be trusted.</li>
+          <li><strong>It has no history.</strong> A row says who has a laptop now, not that it was repaired twice and returned once.</li>
+          <li><strong>Employees can't see it.</strong> The people holding the equipment have no view of it and no simple way to report a fault.</li>
+        </ol>
+        <p class="todo">Add how you researched this (for example, talking to the admin who manages equipment today), with one real quote if you have it.</p>
+      </section>
+
+      <!-- 5. User flow -->
+      <section class="cs-section reveal">
+        <span class="num">User flow</span>
+        <h2>Two journeys, one record</h2>
+        <h3>Employee</h3>
+        <ol class="flow" aria-label="Employee journey">
+          <li>Activate with work email</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Enter 6-digit code</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Set password</li><li class="arrow" aria-hidden="true">→</li>
+          <li>See my assets</li><li class="arrow" aria-hidden="true">→</li>
+          <li class="decide">Report an issue</li>
+        </ol>
+        <h3 style="margin-top:28px">Admin</h3>
+        <ol class="flow" aria-label="Admin journey">
+          <li>Check totals and low stock</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Add or assign items</li><li class="arrow" aria-hidden="true">→</li>
+          <li class="decide">Follow asset history</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Export reports</li>
+        </ol>
+      </section>
+
+      <!-- 6. Key decisions -->
+      <section class="cs-section reveal">
+        <span class="num">Key decisions</span>
+        <h2>Choices that shaped Quarters</h2>
+
+        <div class="decision">
+          <h3>1. Four numbers before any table</h3>
+          <dl>
+            <dt>Chosen</dt><dd>The inventory opens with four totals: all items, assigned, unassigned and low stock (items below their minimum quantity).</dd>
+            <dt>Why</dt><dd>An admin's first questions are "do we have enough?" and "what's sitting unused?". The totals answer them before any searching.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>2. Every item keeps its story</h3>
+          <dl>
+            <dt>Chosen</dt><dd>Asset history records each event (added, assigned, returned, restocked, issue reported) with who did it, when, and the department. Employees see the same timeline for their own devices.</dd>
+            <dt>Why</dt><dd>"Who had this last and what happened to it?" is the question spreadsheets can't answer. A timeline settles it and builds accountability on both sides.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>3. Invite-only accounts with a work email</h3>
+          <dl>
+            <dt>Chosen</dt><dd>Employees activate their account with their work email and a 6-digit code, then set a password. There's no open sign-up.</dd>
+            <dt>Why</dt><dd>This is company equipment data. Tying accounts to work email keeps out anyone who doesn't work there.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>4. Reporting a fault is one short form</h3>
+          <dl>
+            <dt>Chosen</dt><dd>From any asset, "Report issue" asks for the issue type, a description, when it happened and an optional photo, then confirms with a ticket ID.</dd>
+            <dt>Why</dt><dd>If reporting is hard, people live with broken equipment. A short form with a reference number gets problems reported early.</dd>
+          </dl>
+        </div>
+      </section>
+
+      <!-- 7. Final design -->
+      <section class="cs-section reveal">
+        <span class="num">Final design</span>
+        <h2>Clear tables, one strong colour</h2>
+        <p>Quarters uses a single red for actions and the brand, on calm white and grey. Status always pairs colour with a word (Available, Unavailable), so it never depends on colour alone.</p>
+
+        <h3>Admin: inventory</h3>
+        <div class="gallery">
+          <figure class="wide"><img src="../images/quarters/categories.jpg" alt="Inventory categories: laptops, chargers, monitors, bags and mice with quantities and availability" width="1300" height="854" loading="lazy"><figcaption>Categories: stock per type of item, with availability.</figcaption></figure>
+          <figure class="wide"><img src="../images/quarters/asset-history.jpg" alt="Asset history: each event with the item, event type, who performed it, quantity, date, assignee and department" width="1300" height="847" loading="lazy"><figcaption>Asset history: every added, assigned and returned item, with who and when.</figcaption></figure>
+        </div>
+
+        <h3 style="margin-top:32px">Employee: my assets</h3>
+        <div class="gallery">
+          <figure class="wide"><img src="../images/quarters/my-assets.jpg" alt="Employee profile with a grid of assigned laptops, each with serial number, status, issue date, View details and Report issue" width="1300" height="1099" loading="lazy"><figcaption>Everything assigned to you, with details and "report issue" on each.</figcaption></figure>
+        </div>
+        <div class="phones-row">
+          <figure><img src="../images/quarters/asset-activity.jpg" alt="Asset activity timeline: assigned, issue reported, collected for repair, repaired, re-assigned" width="430" height="1032" loading="lazy"><figcaption>Activity: the device's full story</figcaption></figure>
+          <figure><img src="../images/quarters/asset-info.jpg" alt="Asset details: who it's assigned to, department, issue date and device information" width="430" height="1032" loading="lazy"><figcaption>Details: assignment and device info</figcaption></figure>
+          <figure><img src="../images/quarters/report-issue.jpg" alt="Report issues form: issue type, description, when it happened and an optional photo" width="430" height="1033" loading="lazy"><figcaption>Report an issue</figcaption></figure>
+          <figure><img src="../images/quarters/report-sent.jpg" alt="Request submitted with a ticket ID" width="540" height="424" loading="lazy"><figcaption>Confirmed, with a ticket ID</figcaption></figure>
+        </div>
+
+        <h3 style="margin-top:32px">Getting in: account activation</h3>
+        <div class="gallery">
+          <figure><img src="../images/quarters/welcome.jpg" alt="Welcome to your employee asset portal" width="1000" height="651" loading="lazy"><figcaption>Welcome</figcaption></figure>
+          <figure><img src="../images/quarters/activate.jpg" alt="Activate your account with your work email" width="1000" height="651" loading="lazy"><figcaption>Activate with a work email</figcaption></figure>
+          <figure><img src="../images/quarters/verify.jpg" alt="Check your email: enter the 6-digit verification code" width="1000" height="651" loading="lazy"><figcaption>Verify with a 6-digit code</figcaption></figure>
+          <figure><img src="../images/quarters/login.jpg" alt="Log in to your account" width="1000" height="652" loading="lazy"><figcaption>Log in</figcaption></figure>
+        </div>
+      </section>
+
+      <!-- 8. Testing -->
+      <section class="cs-section reveal">
+        <span class="num">Testing and results</span>
+        <h2>What testing showed</h2>
+        <p class="todo">What you tested (for example, asking an admin to find who has a specific laptop, and an employee to report a fault), what confused them, and what you changed.</p>
+      </section>
+
+      <!-- 9. Next -->
+      <section class="cs-section reveal">
+        <span class="num">What I'd do next</span>
+        <h2>Next steps</h2>
+        <ul>
+          <li>Design the admin side of issue reports: assigning a repair and telling the employee when it's done.</li>
+          <li>Add reminders when someone leaves the company, so their equipment is returned.</li>
+          <li>Design the Employees and Reports pages from the sidebar.</li>
+        </ul>
+        <p class="todo">One line on what you learned designing Quarters.</p>
+      </section>
+
+      <div class="next">
+        <div>
+          <span>Next case study</span>
+          <h2>Kandid</h2>
+        </div>
+        <a class="btn btn-dark" href="kandid.html">Read Kandid <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="page-footer" id="contact">
+    <div class="inner">
+      <div class="actions">
+        <a class="btn btn-primary" href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/your-profile" rel="noopener">LinkedIn</a>
+      </div>
+      <p style="margin:0">✉ <a href="mailto:your-email@example.com">your-email@example.com</a> · © <span data-year>2026</span> Andrew Onyegbule</p>
+    </div>
+  </footer>
+  <a class="to-top" href="#main" aria-label="Back to top">↑</a>
+  <script src="../js/site.js" defer></script>
+</body>
+</html>
