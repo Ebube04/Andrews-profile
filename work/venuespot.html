@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VenueSpot: find and book event venues · Andrew Onyegbule</title>
+  <meta name="description" content="Case study: VenueSpot helps people find, compare and enquire about event venues in one place, with prices and details up front. Designed by Andrew Onyegbule.">
+  <meta property="og:title" content="VenueSpot case study · Andrew Onyegbule">
+  <meta property="og:description" content="Finding an event venue without the endless calls: search, compare prices up front and send one enquiry.">
+  <meta property="og:image" content="../images/venuespot/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C0EB75'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23191D21'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body class="cs-venuespot">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html" aria-label="Andrew Onyegbule, home">
+        <span class="monogram" aria-hidden="true">A</span>
+        <span class="name">Andrew Onyegbule</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Cover -->
+    <section class="cs-cover">
+      <div class="wrap">
+        <a class="crumb" href="../index.html#work"><span aria-hidden="true">←</span> All case studies</a>
+        <span class="cs-label">VenueSpot · Website design</span>
+        <h1>Finding the right event venue, without calling ten venue owners</h1>
+        <p class="summary">A venue marketplace for weddings, birthdays, corporate events and exhibitions. Search by location, date and guest count, compare venues with prices and facilities up front, then send one booking enquiry.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Product designer: UX, UI and design system</dd></div>
+          <div><dt>Timeline</dt><dd class="todo" style="margin:0;padding:6px 10px;font-size:14px">weeks and months</dd></div>
+          <div><dt>Tools</dt><dd>Figma</dd></div>
+          <div><dt>Design file</dt><dd><a href="https://www.figma.com/design/RW2h2LKfhlMa3vpTw3lVlC/My-Portfolio?node-id=15-448" target="_blank" rel="noopener">View in Figma ↗</a></dd></div>
+        </dl>
+        <div class="project" style="margin-top:40px"><div class="panel tint-venuespot" style="aspect-ratio:16/9"><div class="mock"><div class="browser" style="width:92%">
+          <img src="../images/venuespot/hero.jpg" alt="VenueSpot homepage: Find the perfect venue for your next event, with a search bar for location, date and guests" width="1400" height="603"></div></div></div></div>
+      </div>
+    </section>
+
+    <div class="wrap narrow">
+      <!-- 2. At a glance -->
+      <section class="cs-section" aria-labelledby="glance">
+        <h2 id="glance" class="visually-hidden">At a glance</h2>
+        <div class="glance">
+          <div><h3>Problem</h3><p>Finding a venue means endless searching, prices you only learn after asking, and calling or messaging each venue owner one by one.</p></div>
+          <div><h3>Solution</h3><p>One search for location, date and guests; venue cards with the price shown; a full detail page; and a single enquiry form with a clear "what happens next".</p></div>
+          <div><h3>Result</h3><p>A complete desktop journey from search to enquiry sent, built on a small design system of components and patterns.</p></div>
+        </div>
+      </section>
+
+      <!-- 3. Problem and users -->
+      <section class="cs-section reveal">
+        <span class="num">The problem</span>
+        <h2>Planning the event is hard enough. Finding the room shouldn't be.</h2>
+        <p>Imagine this: Funmi is planning her parents' 30th anniversary in Lagos, for about 150 guests. She finds venues on Instagram, but none of the posts show a price. She sends messages to six venues, waits two days for replies, and learns that half are already booked on her date and one only holds 80 people.</p>
+        <p>Every venue answers the same three questions differently: is it free on my date, does it fit my guests, and what does it cost? The person planning the event does the work of comparing, by hand, across chats and calls.</p>
+        <blockquote>How might we help someone find a venue that fits their date, guest count and budget, and reach the owner, without contacting every venue one by one?</blockquote>
+
+        <h3>Who it's for</h3>
+        <div class="table-scroll">
+          <table class="simple">
+            <thead><tr><th>Person</th><th>Wants</th><th>Gets in the way</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Event host</strong> (weddings, birthdays, anniversaries)</td><td>A venue that fits the date, the guests and the budget</td><td>Prices hidden until you ask; slow replies; no way to compare</td></tr>
+              <tr><td><strong>Corporate or event planner</strong></td><td>Shortlist several options quickly, with the facilities they need</td><td>Facilities and capacity scattered across calls and PDFs</td></tr>
+              <tr><td><strong>Venue owner</strong></td><td>Serious enquiries with the details already filled in</td><td>Repeating the same answers to people whose event doesn't fit</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 4. Research -->
+      <section class="cs-section reveal">
+        <span class="num">Research</span>
+        <h2>The four frictions</h2>
+        <p>Looking at how people find venues today, through social media, word of mouth and listing sites, the same four frictions kept coming up. They became the four promises on the homepage:</p>
+        <ol class="insights">
+          <li><strong>Endless searching.</strong> Venues aren't searchable by what actually rules them out: location, event type and guest count.</li>
+          <li><strong>Hidden prices.</strong> People make enquiries just to learn a venue is far outside their budget.</li>
+          <li><strong>One owner at a time.</strong> Each venue means a new call or chat, and the same questions again.</li>
+          <li><strong>Not enough to decide.</strong> A few photos rarely show capacity, facilities, parking or exactly where the venue is.</li>
+        </ol>
+        <p class="todo">Add how you researched this (for example, people you spoke to who had planned an event, or venue sites you reviewed), with one real quote if you have it.</p>
+      </section>
+
+      <!-- 5. User flow -->
+      <section class="cs-section reveal">
+        <span class="num">User flow</span>
+        <h2>From search to enquiry sent</h2>
+        <ol class="flow" aria-label="Main journey">
+          <li>Search: location, date, guests</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Browse venues or event types</li><li class="arrow" aria-hidden="true">→</li>
+          <li class="decide">Venue page: photos, facilities, price, map</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Booking enquiry form</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Enquiry sent + reference</li>
+        </ol>
+        <p style="margin-top:20px">People who prefer to talk first can choose "Contact venue owner" on the venue page instead of the form.</p>
+      </section>
+
+      <!-- 6. Key decisions -->
+      <section class="cs-section reveal">
+        <span class="num">Key decisions</span>
+        <h2>Choices that shaped VenueSpot</h2>
+
+        <div class="decision">
+          <h3>1. Search by what rules a venue out</h3>
+          <dl>
+            <dt>Chosen</dt><dd>The hero is a single search bar with three fields: location, date and number of guests.</dd>
+            <dt>Why</dt><dd>These three answer "can this venue even work?" before anything else. Filtering by them first removes most of the wasted enquiries.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>2. Show the price on every card</h3>
+          <dl>
+            <dt>Chosen</dt><dd>Each venue card shows a starting price per event, plus capacity, rating and key facilities, before you open it.</dd>
+            <dt>Why</dt><dd>Hidden prices were the biggest reason people contacted venues they could never afford. Up-front prices let people compare and shortlist on their own.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>3. An enquiry, not an instant booking, and say so</h3>
+          <dl>
+            <dt>Chosen</dt><dd>The form collects everything a venue owner needs (event type, date, guests, a note). The confirmation gives a reference number and says plainly that the booking isn't confirmed until the venue agrees the details.</dd>
+            <dt>Why</dt><dd>Venues still check availability and negotiate. Promising instant booking would break trust; a clear "what happens next" sets honest expectations.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>4. Everything to decide on one page</h3>
+          <dl>
+            <dt>Chosen</dt><dd>The venue page puts photos, capacity, event types, facilities, reviews and a map on one screen, with the "Book this venue" box always beside them.</dd>
+            <dt>Why</dt><dd>People shouldn't need a phone call to learn if there's parking or air conditioning. The decision and the action sit side by side.</dd>
+          </dl>
+        </div>
+      </section>
+
+      <!-- 7. Final design -->
+      <section class="cs-section reveal">
+        <span class="num">Final design</span>
+        <h2>Warm, photo-led and easy to compare</h2>
+        <p>The brand line is "Good spaces. Great gatherings." I used a warm orange taken from the candlelit venue photography, so the interface and the photos feel like one piece. Behind the screens is a small design system: actions, form fields, selection controls, icons and feedback, plus patterns for search and filters, date and availability, venue cards and the booking summary.</p>
+        <div class="gallery">
+          <figure class="wide">
+            <img src="../images/venuespot/featured.jpg" alt="Featured venues: three venue cards, each with a photo, tags, capacity, rating, facilities and a starting price" width="1200" height="592" loading="lazy">
+            <figcaption>Featured venues: price, capacity, rating and facilities on every card.</figcaption>
+          </figure>
+          <figure class="wide">
+            <img src="../images/venuespot/venue-detail.jpg" alt="The Garden Hall venue page: photo gallery, capacity, facilities, reviews, a map and a Book this venue box" width="1200" height="1120" loading="lazy">
+            <figcaption>Venue page: everything needed to decide, with the booking box always beside it.</figcaption>
+          </figure>
+          <figure class="wide">
+            <img src="../images/venuespot/booking-enquiry.jpg" alt="Booking enquiry form with name, email, phone, event type, date, guests and a note, beside a summary of the venue" width="1200" height="833" loading="lazy">
+            <figcaption>Booking enquiry: one form, with the venue summary kept in view.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/venuespot/enquiry-sent.jpg" alt="Your enquiry has been sent: reference number, venue, date, guests and what happens next" width="800" height="685" loading="lazy">
+            <figcaption>Confirmation: a reference number and an honest "what happens next".</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/venuespot/event-types.jpg" alt="Event types: weddings, art gallery shows, birthdays and corporate events" width="1200" height="908" loading="lazy">
+            <figcaption>Browse by event type when you don't have a venue in mind yet.</figcaption>
+          </figure>
+          <figure class="wide">
+            <img src="../images/venuespot/why.jpg" alt="Why choose VenueSpot: four cards about matching venues, upfront prices, one enquiry and full venue details" width="1200" height="383" loading="lazy">
+            <figcaption>The four frictions, turned into four promises.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 8. Testing and results -->
+      <section class="cs-section reveal">
+        <span class="num">Testing and results</span>
+        <h2>What testing showed</h2>
+        <p class="todo">What you tested (for example, asking 3–5 people to find a venue for 100 guests and send an enquiry), what confused them, and what you changed.</p>
+      </section>
+
+      <!-- 9. What I'd do next -->
+      <section class="cs-section reveal">
+        <span class="num">What I'd do next</span>
+        <h2>Next steps</h2>
+        <ul>
+          <li>Design the mobile version, since most people will search for venues on their phones.</li>
+          <li>Show live availability on the date picker, so people only enquire about venues that are free.</li>
+          <li>Design the venue owner's side: listing a space and replying to enquiries.</li>
+        </ul>
+        <p class="todo">One line on what you learned designing VenueSpot.</p>
+      </section>
+
+      <div class="next">
+        <div>
+          <span>Next case study</span>
+          <h2>ErrandFlow</h2>
+        </div>
+        <a class="btn btn-dark" href="errandflow.html">Read ErrandFlow <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="page-footer" id="contact">
+    <div class="inner">
+      <div class="actions">
+        <a class="btn btn-dark" href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/your-profile" rel="noopener">LinkedIn</a>
+      </div>
+      <p style="margin:0">✉ <a href="mailto:your-email@example.com">your-email@example.com</a> · © <span data-year>2026</span> Andrew Onyegbule</p>
+    </div>
+  </footer>
+  <a class="to-top" href="#main" aria-label="Back to top">↑</a>
+  <script src="../js/site.js" defer></script>
+</body>
+</html>

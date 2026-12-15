@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ErrandFlow: plan your day and your route · Andrew Onyegbule</title>
+  <meta name="description" content="Case study: ErrandFlow turns a scattered list of errands into one realistic plan, with the best order and route across the city. Designed by Andrew Onyegbule.">
+  <meta property="og:title" content="ErrandFlow case study · Andrew Onyegbule">
+  <meta property="og:description" content="Plan less, do more, waste less: errands, times and routes in one plan.">
+  <meta property="og:image" content="../images/errandflow/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C0EB75'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23191D21'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body class="cs-errandflow">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html" aria-label="Andrew Onyegbule, home">
+        <span class="monogram" aria-hidden="true">A</span>
+        <span class="name">Andrew Onyegbule</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Cover -->
+    <section class="cs-cover">
+      <div class="wrap">
+        <a class="crumb" href="../index.html#work"><span aria-hidden="true">←</span> All case studies</a>
+        <span class="cs-label">ErrandFlow · Web and mobile app</span>
+        <h1>Turning a scattered day of errands into one realistic plan</h1>
+        <p class="summary">A day planner for busy Nigerians. Add your errands, places and times; ErrandFlow puts them in a sensible order, plans the route across the city and keeps you on track as the day changes.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Product designer: UX, UI, landing page and app</dd></div>
+          <div><dt>Timeline</dt><dd class="todo" style="margin:0;padding:6px 10px;font-size:14px">weeks and months</dd></div>
+          <div><dt>Tools</dt><dd>Figma</dd></div>
+          <div><dt>Design file</dt><dd><a href="https://www.figma.com/design/HnJgHGDPduTRRgrN09NmjB/Andrew-s-Portfolio?node-id=3034-3848" target="_blank" rel="noopener">View in Figma ↗</a></dd></div>
+        </dl>
+        <div class="project" style="margin-top:40px"><div class="panel tint-errandflow" style="aspect-ratio:16/9"><div class="mock"><div class="browser" style="width:92%">
+          <img src="../images/errandflow/hero.jpg" alt="ErrandFlow homepage: Plan less. Do more. Waste less. Beside it, the planner dashboard with a route map of Lagos and the phone app" width="1400" height="713"></div></div></div></div>
+      </div>
+    </section>
+
+    <div class="wrap narrow">
+      <!-- 2. At a glance -->
+      <section class="cs-section" aria-labelledby="glance">
+        <h2 id="glance" class="visually-hidden">At a glance</h2>
+        <div class="glance">
+          <div><h3>Problem</h3><p>Errands live in people's heads, chats and notes. Without an order or a route, a day of small tasks turns into hours of back-and-forth across town.</p></div>
+          <div><h3>Solution</h3><p>Add activities once; get a timeline in a sensible order, the route on a map, travel time built in, and suggestions when plans change.</p></div>
+          <div><h3>Result</h3><p>A landing page plus the planner on desktop and phone: today's plan, live map, progress and smart suggestions.</p></div>
+        </div>
+      </section>
+
+      <!-- 3. Problem and users -->
+      <section class="cs-section reveal">
+        <span class="num">The problem</span>
+        <h2>Your day shouldn't feel like a puzzle</h2>
+        <p>Imagine this: it's Saturday in Lagos. Tolu has to go to the bank, print documents for Monday, buy groceries and pick up a package, and is due at a friend's place at 6pm. She does them in the order she remembers them, crosses the same bridge twice, finds the print shop closed, and misses the pickup window.</p>
+        <p>None of the errands is hard. The hard part is fitting them together: what to do first, where each one is, how long the traffic will take, and what to do when one thing runs late.</p>
+        <img src="../images/errandflow/problem.jpg" alt="Your day shouldn't feel like a puzzle: too many errands, poor coordination, location challenge and changing plans" width="1200" height="736" loading="lazy" style="border-radius:16px;border:1px solid var(--line);margin:8px 0 24px">
+        <blockquote>How might we turn a scattered list of errands into one clear, realistic plan for the day, and keep it realistic when the day changes?</blockquote>
+
+        <h3>Who it's for</h3>
+        <div class="table-scroll">
+          <table class="simple">
+            <thead><tr><th>Person</th><th>Juggles</th><th>Gets in the way</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Students</strong></td><td>Assignments, projects, reading timetables, printouts</td><td>Deadlines and errands in different places, no single plan</td></tr>
+              <tr><td><strong>Professionals</strong></td><td>Work schedules, tasks and meetings</td><td>Errands squeezed between meetings with no idea of travel time</td></tr>
+              <tr><td><strong>Business owners</strong></td><td>Supplies, deliveries, orders, client meetings</td><td>Runs across the city in the wrong order waste fuel and hours</td></tr>
+              <tr><td><strong>Households</strong></td><td>Grocery runs, re-ordering, school pickups</td><td>Family plans change daily, and the plan lives in one person's head</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 4. Research -->
+      <section class="cs-section reveal">
+        <span class="num">Research</span>
+        <h2>Four reasons days fall apart</h2>
+        <ol class="insights">
+          <li><strong>Too many errands.</strong> A to-do list says what to do, never when or in what order.</li>
+          <li><strong>Poor coordination.</strong> Times, places and deadlines live in different apps, so clashes appear only on the day.</li>
+          <li><strong>Location challenge.</strong> In a city like Lagos, the order you visit places in can add or save hours of traffic.</li>
+          <li><strong>Changing plans.</strong> One late meeting breaks the rest of the day, and there's no easy way to re-plan.</li>
+        </ol>
+        <p>That led to one product promise: <strong>ErrandFlow turns scattered activities into one clear, realistic plan.</strong> "Realistic" became the test for every feature: does it account for travel time, opening hours and the fact that plans change?</p>
+        <p class="todo">Add how you researched this (people you interviewed, surveys, apps you compared), with one real quote if you have it.</p>
+      </section>
+
+      <!-- 5. User flow -->
+      <section class="cs-section reveal">
+        <span class="num">User flow</span>
+        <h2>From to-dos to done, in three steps</h2>
+        <ol class="flow" aria-label="Main journey">
+          <li>Add activities: task, place, preferred time, priority</li><li class="arrow" aria-hidden="true">→</li>
+          <li class="decide">Plan your day: best order + route</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Follow the plan: live updates, navigate</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Mark tasks complete</li>
+        </ol>
+        <img src="../images/errandflow/steps.jpg" alt="Get from your to-dos to done in three steps: add your activities, plan your day, follow your plans" width="1200" height="417" loading="lazy" style="border-radius:16px;border:1px solid var(--line);margin-top:24px">
+      </section>
+
+      <!-- 6. Key decisions -->
+      <section class="cs-section reveal">
+        <span class="num">Key decisions</span>
+        <h2>Choices that shaped ErrandFlow</h2>
+
+        <div class="decision">
+          <h3>1. Time and place, side by side</h3>
+          <dl>
+            <dt>Chosen</dt><dd>"Today's plan" is a timeline of activities with times and status, shown next to a map with each stop numbered in order and the total travel time.</dd>
+            <dt>Why</dt><dd>A list alone hides the travel; a map alone hides the deadlines. Seeing both at once is what makes a plan realistic.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>2. Suggest, don't take over</h3>
+          <dl>
+            <dt>Chosen</dt><dd>ErrandFlow offers smart suggestions, such as combining a pharmacy visit with grocery shopping to save 20 minutes, with an "Optimize route" button. The person decides.</dd>
+            <dt>Why</dt><dd>People know things the app can't, like which friend is always late. Suggestions save time without making anyone feel the app is running their day.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>3. Plan for travel time, buffers and opening hours</h3>
+          <dl>
+            <dt>Chosen</dt><dd>Each activity has a place and a preferred time, and the plan accounts for travel time, buffers, deadlines and business opening hours, flagging clashes before they happen.</dd>
+            <dt>Why</dt><dd>A plan that ignores traffic or a closed shop is just another to-do list. Warning people early is what keeps the day on track.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>4. Works in the browser, free to start</h3>
+          <dl>
+            <dt>Chosen</dt><dd>ErrandFlow runs on phone, tablet or computer without installing an app, and the free plan covers up to 10 activities a day.</dd>
+            <dt>Why</dt><dd>Asking people to download an app and pay before they've seen it work is a big ask. Starting free in the browser removes both.</dd>
+          </dl>
+        </div>
+      </section>
+
+      <!-- 7. Final design -->
+      <section class="cs-section reveal">
+        <span class="num">Final design</span>
+        <h2>Bright, calm and focused on today</h2>
+        <p>One confident blue for actions and the route, green for done, amber for pending, and plenty of white space. The dashboard greets you by name and answers three questions at a glance: how many activities today, how many are done, and how much time is left.</p>
+        <div class="gallery">
+          <figure class="wide">
+            <img src="../images/errandflow/features.jpg" alt="Everything you need in one place: smart planner, route optimization, time management, interactive maps, reminders, beside the phone app showing today's plan" width="1200" height="646" loading="lazy">
+            <figcaption>The phone app: today's plan as a timeline, with progress at the top.</figcaption>
+          </figure>
+          <figure class="wide">
+            <img src="../images/errandflow/route-map.jpg" alt="Route map of Lagos with numbered stops and a 28-minute, 12 km trip, beside a list of benefits" width="1200" height="569" loading="lazy">
+            <figcaption>Every stop on one map, in order, with the travel time.</figcaption>
+          </figure>
+          <figure class="wide">
+            <img src="../images/errandflow/audiences.jpg" alt="Made for your everyday life: students, professionals, business owners and households" width="1200" height="875" loading="lazy">
+            <figcaption>Four kinds of busy days, one planner.</figcaption>
+          </figure>
+          <figure class="wide">
+            <img src="../images/errandflow/pricing.jpg" alt="Pricing: Basic plan free, Pro plan ₦4,000 a month, Enterprise plan ₦10,000 a month" width="1200" height="562" loading="lazy">
+            <figcaption>Pricing in naira: free to start, then plans for teams.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 8. Testing and results -->
+      <section class="cs-section reveal">
+        <span class="num">Testing and results</span>
+        <h2>What testing showed</h2>
+        <p class="todo">What you tested (for example, asking 3–5 people to plan a real Saturday of errands in the prototype), what confused them, and what you changed.</p>
+      </section>
+
+      <!-- 9. What I'd do next -->
+      <section class="cs-section reveal">
+        <span class="num">What I'd do next</span>
+        <h2>Next steps</h2>
+        <ul>
+          <li>Design the re-planning moment in detail: what the app shows when one activity runs late.</li>
+          <li>Let households share a plan, so school pickups and grocery runs aren't in one person's head.</li>
+          <li>Test the route suggestions against real Lagos traffic at different times of day.</li>
+        </ul>
+        <p class="todo">One line on what you learned designing ErrandFlow.</p>
+      </section>
+
+      <div class="next">
+        <div>
+          <span>Next case study</span>
+          <h2>Kandid</h2>
+        </div>
+        <a class="btn btn-dark" href="kandid.html">Read Kandid <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="page-footer" id="contact">
+    <div class="inner">
+      <div class="actions">
+        <a class="btn btn-dark" href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/your-profile" rel="noopener">LinkedIn</a>
+      </div>
+      <p style="margin:0">✉ <a href="mailto:your-email@example.com">your-email@example.com</a> · © <span data-year>2026</span> Andrew Onyegbule</p>
+    </div>
+  </footer>
+  <a class="to-top" href="#main" aria-label="Back to top">↑</a>
+  <script src="../js/site.js" defer></script>
+</body>
+</html>

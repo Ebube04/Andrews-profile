@@ -28,6 +28,8 @@
 
 .cs-meterz { --accent: #3b6d11; --tint: #eef8dc; }
 .cs-kandid { --accent: #0e7090; --tint: #e2f0f5; }
+.cs-venuespot { --accent: #b03d0c; --tint: #fbeee6; }
+.cs-errandflow { --accent: #2433c9; --tint: #e9ecfd; }
 .cs-releaf { --accent: #1b5e3b; --tint: #e7f4ec; }
 
 *, *::before, *::after { box-sizing: border-box; }
