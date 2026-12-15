@@ -44,7 +44,7 @@ Then open http://localhost:8080.
 ## Before launch
 
 1. **Contact links.** Replace `your-email@example.com` and `https://www.linkedin.com/in/your-profile` in every `.html` file.
-2. **CV.** Add a one-page CV as `cv/Andrew-Onyegbule-CV.pdf` (the Resume buttons link there).
+2. **CV.** Done: `cv/Andrew-Onyegbule-CV.pdf`. The menu link opens it; the "Download resume" button saves it. To update it, replace that file and keep the name.
 3. **"To fill in" boxes.** Search for `class="todo"`. Each dashed box is something only I know (research, quotes,
    timelines, results). Replace it with real content or delete it. Never ship invented research.
 4. **Check** every link, test on a real Android phone, and run Lighthouse in Chrome.
