@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReLeaf: recycling pickup without an account · Andrew Onyegbule</title>
+  <meta name="description" content="Case study: ReLeaf lets households and businesses book a recycling pickup in under 3 minutes, without an account. Designed in Figma and built in React by Andrew Onyegbule.">
+  <meta property="og:title" content="ReLeaf case study · Andrew Onyegbule">
+  <meta property="og:description" content="Book a recycling pickup in under 3 minutes, no account needed.">
+  <meta property="og:image" content="../images/releaf/hero-home.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C0EB75'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23191D21'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body class="cs-releaf">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html" aria-label="Andrew Onyegbule, home">
+        <span class="monogram" aria-hidden="true">A</span>
+        <span class="name">Andrew Onyegbule</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Cover -->
+    <section class="cs-cover">
+      <div class="wrap">
+        <a class="crumb" href="../index.html#work"><span aria-hidden="true">←</span> All case studies</a>
+        <span class="cs-label">ReLeaf · Responsive website</span>
+        <h1>Booking a recycling pickup in under three minutes, no account needed</h1>
+        <p class="summary">A responsive website where households and businesses book a recycling pickup in a few minutes, without creating an account. I designed it in Figma, then built it in React.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Product designer: research, UX, UI, design system, front end</dd></div>
+          <div><dt>Timeline</dt><dd class="todo" style="margin:0;padding:6px 10px;font-size:14px">weeks and months</dd></div>
+          <div><dt>Tools</dt><dd>Figma, React, Tailwind CSS</dd></div>
+          <div><dt>Platforms</dt><dd>Desktop web (1440) and mobile web (430)</dd></div>
+        </dl>
+        <div class="project" style="margin-top:40px"><div class="panel tint-releaf" style="aspect-ratio:16/9">
+          <div class="mock">
+            <div class="browser" style="width:80%;margin-right:14%"><img src="../images/releaf/screen-home.jpg" alt="ReLeaf homepage on desktop: recycling pickup for homes and businesses, with Schedule pickup and View materials buttons" width="800" height="506"></div>
+            <div class="phone" style="width:22%;right:4%"><img src="../images/releaf/phone-home.jpg" alt="ReLeaf homepage on a phone" width="780" height="1688"></div>
+          </div>
+        </div></div>
+      </div>
+    </section>
+
+    <div class="wrap narrow">
+      <!-- 2. At a glance -->
+      <section class="cs-section" aria-labelledby="glance">
+        <h2 id="glance" class="visually-hidden">At a glance</h2>
+        <div class="glance">
+          <div><h3>Problem</h3><p>Booking a recycling pickup feels like more effort than throwing things away: unclear rules, unknown coverage and forced sign-up.</p></div>
+          <div><h3>Solution</h3><p>Six screens that each answer one question before booking, all ending in the same Schedule pickup action. No account.</p></div>
+          <div><h3>Result</h3><p>A live-ready React site scoring 100 for accessibility, best practices and SEO on every page, and 97–99 for speed.</p></div>
+        </div>
+      </section>
+
+      <!-- 3. Problem and users -->
+      <section class="cs-section reveal">
+        <span class="num">The problem</span>
+        <h2>Recycling is easy to want and hard to do</h2>
+        <p>Imagine this: it's Saturday morning, and a bag of bottles and boxes is waiting by the door. Ada wants to recycle it. But which plastics count? Does anyone collect on her street? Does she need an account? Ten minutes later, it all goes in the bin.</p>
+        <p>Four frictions push people like Ada back to the bin:</p>
+        <ul>
+          <li><strong>Unclear rules.</strong> People don't know which plastics, papers or batteries are accepted, so they guess or give up.</li>
+          <li><strong>Unknown coverage.</strong> Many services cover only some neighbourhoods, and people find out late.</li>
+          <li><strong>Heavy sign-up.</strong> Creating an account to book one pickup puts first-time users off.</li>
+          <li><strong>Rejected pickups.</strong> Wrong or unprepared materials get left behind, wasting the collector's trip.</li>
+        </ul>
+        <blockquote>How might we help households and small businesses book a correct pickup quickly, without an account, and know before booking that we serve their area and accept their materials?</blockquote>
+        <p class="todo">Add one real quote or number from your research, for example "7 of 10 people I spoke to didn't know whether plastic bags are recyclable."</p>
+
+        <h3>Who it's for</h3>
+        <div class="table-scroll">
+          <table class="simple">
+            <thead><tr><th>Person</th><th>Who they are</th><th>What they need</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Household recycler</strong></td><td>Busy adult or family; recycles when it's easy</td><td>A quick one-off pickup, simple rules, no account</td></tr>
+              <tr><td><strong>Small business owner</strong></td><td>Office, restaurant or shop manager</td><td>Recurring pickups, bigger volumes, reliable time windows</td></tr>
+              <tr><td><strong>First-time visitor</strong></td><td>Curious but unsure</td><td>Proof the service covers them, and what it accepts</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 4. Research -->
+      <section class="cs-section reveal">
+        <span class="num">Research</span>
+        <h2>What people check first</h2>
+        <p class="todo">Say what research you did (interviews, a survey, a competitor review of 2–3 pickup services, a usability test) and with how many people. Keep only what you actually did.</p>
+        <ol class="insights">
+          <li>People check <em>what's accepted</em> before anything else.</li>
+          <li>Coverage is the first deal-breaker, so the area check must come early.</li>
+          <li>Most people would abandon a booking that demands an account.</li>
+        </ol>
+      </section>
+
+      <!-- 5. User flow -->
+      <section class="cs-section reveal">
+        <span class="num">User flow</span>
+        <h2>Five steps, one decision</h2>
+        <ol class="flow" aria-label="Booking flow">
+          <li>Land on Home</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Check accepted materials</li><li class="arrow" aria-hidden="true">→</li>
+          <li class="decide">Do we serve your area?</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Schedule pickup</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Confirmation</li>
+        </ol>
+        <p style="margin-top:20px">How It Works and Contact sit to the side: they answer questions without blocking the path to booking. The Schedule pickup button is in the header on every page.</p>
+      </section>
+
+      <!-- 6. Key decisions -->
+      <section class="cs-section reveal">
+        <span class="num">Key decisions</span>
+        <h2>Every screen answers one question</h2>
+
+        <div class="decision">
+          <h3>1. No account, said up front</h3>
+          <dl>
+            <dt>Rejected</dt><dd>Sign up first, then book, the pattern most service sites use.</dd>
+            <dt>Chosen</dt><dd>Booking needs only contact details, and "No account needed" is the first benefit card on Home.</dd>
+            <dt>Why</dt><dd>Sign-up was the biggest reason to leave. Removing it changed the whole flow: one decision shaped every screen.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>2. One-page booking form with a live summary</h3>
+          <dl>
+            <dt>Rejected</dt><dd>A five-page wizard with a page load at every step.</dd>
+            <dt>Chosen</dt><dd>One page with numbered sections, big selectable cards for property type and materials, and a pickup summary that updates as you go.</dd>
+            <dt>Why</dt><dd>Fewer page loads on slow mobile data; cards are bigger tap targets than radio buttons; seeing the summary means fewer mistakes at the end.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>3. Status shown with words and icons, not colour</h3>
+          <dl>
+            <dt>Rejected</dt><dd>Green and red dots for accepted and not accepted.</dd>
+            <dt>Chosen</dt><dd>Tags that say "Accepted" or "Not accepted" with an icon, grouped by Plastics, Paper, Metals and Glass.</dd>
+            <dt>Why</dt><dd>About 1 in 12 men can't tell red from green. Words work for everyone and are faster to scan.</dd>
+          </dl>
+        </div>
+      </section>
+
+      <!-- 7. Final design -->
+      <section class="cs-section reveal">
+        <span class="num">Final design</span>
+        <h2>One deep green, calm and trustworthy</h2>
+        <p>A single deep green carries the brand, the actions and the footer. Inter type, an 8 px spacing scale and rounded cards keep it friendly. I designed six screens at two sizes, a style guide, components and a board of navigation and service patterns.</p>
+        <div class="gallery">
+          <figure class="wide">
+            <img src="../images/releaf/screen-schedule.jpg" alt="Schedule pickup form with numbered sections and a live pickup summary beside it" width="800" height="500" loading="lazy">
+            <figcaption>Schedule pickup: one page, numbered sections, and a summary that updates as you fill it in.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/releaf/screen-materials.jpg" alt="Accepted materials grouped under Plastics, with Accepted, Conditional and Not accepted tags" width="800" height="500" loading="lazy">
+            <figcaption>Accepted materials: filter chips by category, and every tag carries a word and an icon.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/releaf/phone-areas.jpg" alt="Service areas page on a phone with the area check form" width="390" height="844" loading="lazy" style="max-height:520px;width:auto;margin:0 auto">
+            <figcaption>Service areas on a phone: "Do we collect in your area?" answered before the booking form.</figcaption>
+          </figure>
+        </div>
+        <p class="todo">Add your Figma style guide board and the empty, loading and error states (area not covered, booking failed).</p>
+      </section>
+
+      <!-- 8. Testing and results -->
+      <section class="cs-section reveal">
+        <span class="num">Testing and results</span>
+        <h2>Critiquing my own design, then building it</h2>
+        <p>A design review before handoff found five problems. I fixed each one in the build:</p>
+        <div class="table-scroll">
+          <table class="simple">
+            <thead><tr><th>Issue found</th><th>Fix</th></tr></thead>
+            <tbody>
+              <tr><td>Mobile headline broke "BUSINESSES" mid-word</td><td>Resized so every word fits on its line</td></tr>
+              <tr><td>White text over busy photos</td><td>Dark overlay behind text, contrast at least 4.5:1</td></tr>
+              <tr><td>Small, pale text on cards and form hints</td><td>At least 14 px on mobile, darker grey</td></tr>
+              <tr><td>Accepted materials very long on mobile</td><td>Filter chips by category</td></tr>
+              <tr><td>Status shown by colour alone</td><td>Text and an icon on every tag</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Building it in React also surfaced problems a static mockup hides: template copy left in the Contact page, every material showing the same tip, and Glass cards labelled "Metal". I fixed them in code and logged them back to the Figma file.</p>
+        <div class="stats">
+          <div><strong>100</strong><span>Lighthouse accessibility, on all 6 pages</span></div>
+          <div><strong>100</strong><span>Best practices and SEO</span></div>
+          <div><strong>97–99</strong><span>Performance on mobile</span></div>
+          <div><strong>&lt;200 KB</strong><span>every photo, as WebP, lazy-loaded</span></div>
+        </div>
+        <p class="todo">If you test the booking flow with people, add the time it took them and what you changed. Target: a first-time visitor books in under 3 minutes.</p>
+      </section>
+
+      <!-- 9. What I'd do next -->
+      <section class="cs-section reveal">
+        <span class="num">What I'd do next</span>
+        <h2>Next steps</h2>
+        <ul>
+          <li>Usability test the Schedule pickup flow with 5 people.</li>
+          <li>Design the "area not covered" waitlist, and the confirmation and reminder messages.</li>
+          <li>Deploy the site and link it here.</li>
+        </ul>
+        <p><strong>What I learned:</strong> designing mobile first would have caught the headline and long-list problems earlier, and every photo with text on it needs a contrast check at every screen size.</p>
+      </section>
+
+      <div class="next">
+        <div>
+          <span>Next case study</span>
+          <h2>Meterz</h2>
+        </div>
+        <a class="btn btn-dark" href="meterz.html">Read Meterz <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="page-footer" id="contact">
+    <div class="inner">
+      <div class="actions">
+        <a class="btn btn-dark" href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/your-profile" rel="noopener">LinkedIn</a>
+      </div>
+      <p style="margin:0">✉ <a href="mailto:your-email@example.com">your-email@example.com</a> · © <span data-year>2026</span> Andrew Onyegbule</p>
+    </div>
+  </footer>
+  <a class="to-top" href="#main" aria-label="Back to top">↑</a>
+  <script src="../js/site.js" defer></script>
+</body>
+</html>

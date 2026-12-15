@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meterz: ride booking with loyalty points · Andrew Onyegbule</title>
+  <meta name="description" content="Case study: Meterz lets riders book trips and pay with loyalty points, with every ride dispatched by a customer service officer. Rider app, CSO portal and driver app by Andrew Onyegbule.">
+  <meta property="og:title" content="Meterz case study · Andrew Onyegbule">
+  <meta property="og:description" content="Ride booking with loyalty points: rider app, CSO portal and driver app.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C0EB75'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23191D21'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body class="cs-meterz">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html" aria-label="Andrew Onyegbule, home">
+        <span class="monogram" aria-hidden="true">A</span>
+        <span class="name">Andrew Onyegbule</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Cover -->
+    <section class="cs-cover">
+      <div class="wrap">
+        <a class="crumb" href="../index.html#work"><span aria-hidden="true">←</span> All case studies</a>
+        <span class="cs-label">Meterz · Mobile apps · Web portal</span>
+        <h1>Rewarding loyal riders, with a human dispatcher behind every trip</h1>
+        <p class="summary">Booking a ride while rewarding loyal riders, with every trip dispatched through a human customer service officer (CSO). Three connected products: a rider app, a CSO portal and a driver app.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Product designer</dd></div>
+          <div><dt>Timeline</dt><dd class="todo" style="margin:0;padding:6px 10px;font-size:14px">weeks and months</dd></div>
+          <div><dt>Tools</dt><dd>Figma</dd></div>
+          <div><dt>Platforms</dt><dd>Rider app, CSO web portal, driver app</dd></div>
+        </dl>
+        <div class="cs-hero-img">
+          <div class="project">
+            <div class="panel tint-meterz">
+              <div class="mock">
+                <div class="browser" style="width:84%;margin-right:14%">
+                  <img src="../images/meterz/portal-dispatch.jpg" alt="Meterz CSO web portal: active rides listed beside a live map of Lagos" width="1400" height="936">
+                </div>
+                <div class="phone">
+                  <img src="../images/meterz/home.jpg" alt="Meterz rider app home screen" width="430" height="932">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap narrow">
+      <!-- 2. At a glance -->
+      <section class="cs-section" aria-labelledby="glance">
+        <h2 id="glance" class="visually-hidden">At a glance</h2>
+        <div class="glance">
+          <div><h3>Problem</h3><p>Riders want quick bookings and a reason to stay loyal; trips go through a human CSO, and drivers need to know exactly how a trip is paid.</p></div>
+          <div><h3>Solution</h3><p>A rider app with points, a CSO portal for dispatch, and a driver app that makes payment status impossible to miss.</p></div>
+          <div><h3>Result</h3><p class="todo" style="margin:0">one line on the outcome</p></div>
+        </div>
+      </section>
+
+      <!-- 3. Problem and users -->
+      <section class="cs-section reveal">
+        <span class="num">The problem</span>
+        <h2>Three people, one trip</h2>
+        <p class="todo">Who has the problem and why it matters, in 2–3 short paragraphs. Add one real quote if you have it.</p>
+        <div class="table-scroll">
+          <table class="simple">
+            <thead><tr><th>Person</th><th>Their job in a trip</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Rider</strong></td><td>Books a ride, earns points, can pay with points</td></tr>
+              <tr><td><strong>CSO</strong> (customer service officer)</td><td>Receives bookings and dispatches each one to a driver</td></tr>
+              <tr><td><strong>Driver</strong></td><td>Accepts or declines trips, and needs to know whether to collect cash</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 4. Research -->
+      <section class="cs-section reveal">
+        <span class="num">Research</span>
+        <h2>What I learned</h2>
+        <p class="todo">What you did (interviews, competitor review of ride apps), then 3 insights, each one sentence.</p>
+      </section>
+
+      <!-- 5. User flow -->
+      <section class="cs-section reveal">
+        <span class="num">User flow</span>
+        <h2>From booking to drop-off</h2>
+        <ol class="flow" aria-label="Main journey">
+          <li>Rider books</li><li class="arrow" aria-hidden="true">→</li>
+          <li>CSO dispatches</li><li class="arrow" aria-hidden="true">→</li>
+          <li class="decide">Driver accepts or declines (60 s)</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Trip</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Paid with cash or points</li>
+        </ol>
+        <p class="todo">Check this flow matches your design, or replace it with your flow diagram.</p>
+      </section>
+
+      <!-- 6. Key decisions -->
+      <section class="cs-section reveal">
+        <span class="num">Key decisions</span>
+        <h2>Choices that shaped Meterz</h2>
+
+        <div class="decision">
+          <h3>1. Drivers can decline, on a 60-second timer</h3>
+          <dl>
+            <dt>Chosen</dt><dd>A driver sees each dispatched trip with a 60-second timer to accept or decline.</dd>
+            <dt>Rejected</dt><dd class="todo" style="margin:0">the option you didn't choose</dd>
+            <dt>Why</dt><dd class="todo" style="margin:0">why the timer works better</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>2. "Paid with points, don't collect cash" on every driver screen</h3>
+          <dl>
+            <dt>Chosen</dt><dd>When a rider pays with points, every driver screen for that trip says so plainly.</dd>
+            <dt>Rejected</dt><dd class="todo" style="margin:0">the option you didn't choose</dd>
+            <dt>Why</dt><dd class="todo" style="margin:0">for example, stopping drivers asking for cash a rider already paid in points</dd>
+          </dl>
+        </div>
+      </section>
+
+      <!-- 7. Final design -->
+      <section class="cs-section reveal">
+        <span class="num">Final design</span>
+        <h2>Rider app, CSO portal and driver app</h2>
+        <p>A rider's trip, from first open to the car arriving.</p>
+        <div class="phones-row">
+          <figure><img src="../images/meterz/onboarding.jpg" alt="Onboarding: Get to wherever destination you're planning to go" width="430" height="932" loading="lazy"><figcaption>Onboarding</figcaption></figure>
+          <figure><img src="../images/meterz/home.jpg" alt="Home: greeting, map, Book a ride, rides taken and points received" width="430" height="932" loading="lazy"><figcaption>Home, with points up front</figcaption></figure>
+          <figure><img src="../images/meterz/choose-ride.jpg" alt="Choose your ride: Standard ₦2,500, Premium ₦3,500 and Extra Space ₦7,500, each showing points earned" width="430" height="932" loading="lazy"><figcaption>Every ride shows the points it earns</figcaption></figure>
+          <figure><img src="../images/meterz/track-rider.jpg" alt="Track your rider: driver Samuel Adeoti, car and plate, with call, message, share and cancel" width="430" height="932" loading="lazy"><figcaption>Track your rider</figcaption></figure>
+        </div>
+        <div class="gallery">
+          <figure class="wide"><img src="../images/meterz/portal-dispatch.jpg" alt="CSO web portal: list of active rides with driver photos, beside a live map" width="1400" height="936" loading="lazy"><figcaption>CSO portal: dispatchers see every active ride on a live map</figcaption></figure>
+        </div>
+        <p class="todo">Add the driver app screens and any empty, loading and error states.</p>
+      </section>
+
+      <!-- 8. Testing and results -->
+      <section class="cs-section reveal">
+        <span class="num">Testing and results</span>
+        <h2>What testing showed</h2>
+        <p class="todo">What you tested, with whom, what changed, and any numbers. Your contrast review of the CSO screens counts: say what you found and fixed.</p>
+      </section>
+
+      <!-- 9. What I'd do next -->
+      <section class="cs-section reveal">
+        <span class="num">What I'd do next</span>
+        <h2>Next steps</h2>
+        <p class="todo">2–3 lines on what you'd do next.</p>
+      </section>
+
+      <div class="next">
+        <div>
+          <span>Next case study</span>
+          <h2>Kandid</h2>
+        </div>
+        <a class="btn btn-dark" href="kandid.html">Read Kandid <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="page-footer" id="contact">
+    <div class="inner">
+      <div class="actions">
+        <a class="btn btn-dark" href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/your-profile" rel="noopener">LinkedIn</a>
+      </div>
+      <p style="margin:0">✉ <a href="mailto:your-email@example.com">your-email@example.com</a> · © <span data-year>2026</span> Andrew Onyegbule</p>
+    </div>
+  </footer>
+  <a class="to-top" href="#main" aria-label="Back to top">↑</a>
+  <script src="../js/site.js" defer></script>
+</body>
+</html>

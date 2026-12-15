@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kandid: AI-assisted CV screening · Andrew Onyegbule</title>
+  <meta name="description" content="Case study: Kandid helps Nigerian HR teams screen up to 5,000 CVs at once, with every score explained. Designed and built by Andrew Onyegbule.">
+  <meta property="og:title" content="Kandid case study · Andrew Onyegbule">
+  <meta property="og:description" content="Screen 5,000 CVs at once, with every score explained. People make every hiring decision.">
+  <meta property="og:image" content="../images/kandid/5-kandids-picks-after.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C0EB75'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23191D21'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body class="cs-kandid">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html" aria-label="Andrew Onyegbule, home">
+        <span class="monogram" aria-hidden="true">A</span>
+        <span class="name">Andrew Onyegbule</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Cover -->
+    <section class="cs-cover">
+      <div class="wrap">
+        <a class="crumb" href="../index.html#work"><span aria-hidden="true">←</span> All case studies</a>
+        <span class="cs-label">Kandid · Web application · AI</span>
+        <h1>Screening 5,000 CVs at once, with every score explained</h1>
+        <p class="summary">An AI-assisted CV screening tool for Nigerian HR teams. Upload up to 5,000 CVs at once; Kandid reads each one, scores it against the job and explains every score. Kandid recommends, people decide.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Product designer and builder: research, UX, UI, brand, front end</dd></div>
+          <div><dt>Timeline</dt><dd>November to December 2026</dd></div>
+          <div><dt>Tools</dt><dd>Claude Code, React, TypeScript, Node.js, PostgreSQL, Render</dd></div>
+          <div><dt>Live demo</dt><dd><a href="https://kandid-ser0.onrender.com" rel="noopener">kandid-ser0.onrender.com</a> (fake data; first load can take a minute)</dd></div>
+        </dl>
+        <div class="project" style="margin-top:40px"><div class="panel tint-kandid" style="aspect-ratio:16/9"><div class="mock"><div class="browser" style="width:92%">
+          <img src="../images/kandid/5-kandids-picks-after.jpg" alt="Kandid's picks: 484 CVs screened, 8 picked for interview, each pick showing the evidence found, with Kandid's written analysis on the right" width="800" height="500"></div></div></div></div>
+      </div>
+    </section>
+
+    <div class="wrap narrow">
+      <!-- 2. At a glance -->
+      <section class="cs-section" aria-labelledby="glance">
+        <h2 id="glance" class="visually-hidden">At a glance</h2>
+        <div class="glance">
+          <div><h3>Problem</h3><p>One job attracts hundreds of CVs. Screening them by hand takes days, varies between reviewers and nobody can explain a ranking.</p></div>
+          <div><h3>Solution</h3><p>Weighted criteria set by the team, bulk upload, a score with evidence for every criterion, and a short list of "Kandid's picks".</p></div>
+          <div><h3>Result</h3><p>A working product, live online, that screened 484 sample CVs and picked 8 to interview, with the reason for every decision.</p></div>
+        </div>
+      </section>
+
+      <!-- 3. Problem and users -->
+      <section class="cs-section reveal">
+        <span class="num">The problem</span>
+        <h2>Too many CVs, too little time, no reasons</h2>
+        <p>Imagine this: it's Monday morning in Lagos. Tunde, a recruiter, posted one job last week, and now 300 CVs are scattered across email, spreadsheets and WhatsApp. Reading them one by one will take days. Each reviewer uses their own unwritten rules, and the same CV is judged differently on different days. Strong people are missed, and the ones who don't fit this role are forgotten before the next one opens.</p>
+        <p>Candidate data is also personal data. Under the Nigeria Data Protection Act 2023, teams need to show consent and who accessed a CV, which almost nobody tracks.</p>
+        <blockquote>How might we help a small HR team screen hundreds of CVs in hours instead of days, consistently and fairly, while keeping every decision in human hands?</blockquote>
+
+        <h3>Who it's for</h3>
+        <div class="table-scroll">
+          <table class="simple">
+            <thead><tr><th>Person</th><th>Wants</th><th>Gets in the way</th></tr></thead>
+            <tbody>
+              <tr><td><strong>HR manager</strong></td><td>Fair, consistent hiring rules and an overview of every role</td><td>No view across jobs; worried about bias and data law</td></tr>
+              <tr><td><strong>Recruiter</strong></td><td>Screen quickly, build shortlists, contact candidates</td><td>Hundreds of CVs per role; the same checks over and over</td></tr>
+              <tr><td><strong>Hiring manager</strong></td><td>A short list of strong people for their team</td><td>Long lists with no explanation and no time to read raw CVs</td></tr>
+              <tr><td><strong>Candidate</strong> (indirect)</td><td>A fair look and a quick reply</td><td>Never hears back; doesn't know if their data is kept</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 4. Research -->
+      <section class="cs-section reveal">
+        <span class="num">Research</span>
+        <h2>Why today's options fall short</h2>
+        <p>I mapped how Nigerian HR teams screen today and reviewed the three kinds of tools they can use. Each one fails in a different way:</p>
+        <ul>
+          <li><strong>Email and spreadsheets:</strong> no scoring, no record of why someone was rejected, and no way to scale past a few dozen CVs.</li>
+          <li><strong>Job-board keyword filters:</strong> reject people on exact words. A "visual designer" is dropped from a "UI designer" search, and nobody is told why.</li>
+          <li><strong>Enterprise applicant tracking systems:</strong> expensive, slow to set up, and built for large foreign companies, not a three-person HR team in Lagos.</li>
+        </ul>
+        <p class="todo">If you spoke to recruiters or HR managers, add how many and one real quote here. Small, honest research beats none.</p>
+        <h3>What I took from it</h3>
+        <ol class="insights">
+          <li>A score nobody can explain gets ignored, so every number needs its evidence next to it.</li>
+          <li>The volume problem is the first page of screening, not the last, so bulk upload has to handle thousands of messy files.</li>
+          <li>Trust depends on fairness: the tool must never see name, age or state of origin, and must never reject anyone by itself.</li>
+        </ol>
+      </section>
+
+      <!-- 5. User flow -->
+      <section class="cs-section reveal">
+        <span class="num">User flow</span>
+        <h2>From job post to interview in one place</h2>
+        <ol class="flow" aria-label="Main journey">
+          <li>Create job + weighted criteria</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Upload 100–5,000 CVs</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Kandid reads and scores</li><li class="arrow" aria-hidden="true">→</li>
+          <li class="decide">Review Kandid's picks + evidence</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Shortlist</li><li class="arrow" aria-hidden="true">→</li>
+          <li>Invite + book interview</li>
+        </ol>
+        <p style="margin-top:20px">People who don't fit this job stay in a talent pool, and Kandid suggests them for related roles later, so good candidates aren't lost.</p>
+      </section>
+
+      <!-- 6. Key decisions -->
+      <section class="cs-section reveal">
+        <span class="num">Key decisions</span>
+        <h2>Three choices that shaped the product</h2>
+
+        <div class="decision">
+          <h3>1. Show evidence, not just a percentage</h3>
+          <dl>
+            <dt>Rejected</dt><dd>A single match score per candidate, as most screening tools show.</dd>
+            <dt>Chosen</dt><dd>Every criterion shows matched, partial or missing, with the line from the CV that proves it: "Matched 6 of 8 required skills", not "86%".</dd>
+            <dt>Why</dt><dd>Hiring managers ignore a number they can't check. Evidence lets them trust the ranking, or overrule it with a written reason.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>2. Recommend, never reject</h3>
+          <dl>
+            <dt>Rejected</dt><dd>Automatically rejecting everyone below a cut-off score.</dd>
+            <dt>Chosen</dt><dd>"Kandid's picks" highlights the strongest few. Everyone else stays in the full list, with the reason they weren't picked, and only a person can change a stage.</dd>
+            <dt>Why</dt><dd>Fairness and accountability. An automatic rejection can't be defended, and the data law expects a person to be responsible.</dd>
+          </dl>
+        </div>
+
+        <div class="decision">
+          <h3>3. Score only what the job needs</h3>
+          <dl>
+            <dt>Rejected</dt><dd>Letting the model weigh the whole CV, including name, photo, age and state of origin.</dd>
+            <dt>Chosen</dt><dd>The hiring team sets the criteria and weights. Kandid scores only skills, experience, education and certifications. Blind review can hide names and contact details too.</dd>
+            <dt>Why</dt><dd>Names and backgrounds bias early screening. Locking the criteria means every applicant is judged by the same rules.</dd>
+          </dl>
+        </div>
+      </section>
+
+      <!-- 7. Final design -->
+      <section class="cs-section reveal">
+        <span class="num">Final design</span>
+        <h2>Calm, plain and explainable</h2>
+        <p>I designed a small brand for Kandid: deep cyan on white, colour saved for meaning, Inter for headings and Open Sans for reading. Success and error states always pair colour with an icon and a word, so nothing depends on colour alone.</p>
+        <div class="gallery">
+          <figure class="wide">
+            <img src="../images/kandid/2-overview-after.jpg" alt="Overview dashboard showing open jobs, applicants and progress" width="800" height="500" loading="lazy">
+            <figcaption>Overview: every open role and what needs attention today.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/kandid/6-cv-imports-after.jpg" alt="CV imports screen showing a bulk upload in progress" width="800" height="500" loading="lazy">
+            <figcaption>CV imports: thousands of files processed in the background, with live progress.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/kandid/4-applicants-after.jpg" alt="Applicants list ranked by score with filters" width="800" height="500" loading="lazy">
+            <figcaption>Applicants: ranked, filterable, with the score's reasons one click away.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/kandid/3-jobs-after.jpg" alt="Jobs list with applicant counts per job" width="800" height="500" loading="lazy">
+            <figcaption>Jobs: each with its own weighted criteria.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/kandid/1-sign-in-after.jpg" alt="Kandid sign-in screen" width="800" height="500" loading="lazy">
+            <figcaption>Sign-in: invitation-only, because this is one organisation's hiring data.</figcaption>
+          </figure>
+        </div>
+
+        <h3 style="margin-top:40px">Before and after the brand pass</h3>
+        <div class="gallery">
+          <figure>
+            <img src="../images/kandid/5-kandids-picks-before.jpg" alt="Kandid's picks before the brand refresh" width="800" height="500" loading="lazy">
+            <figcaption>Before</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/kandid/5-kandids-picks-after.jpg" alt="Kandid's picks after the brand refresh" width="800" height="500" loading="lazy">
+            <figcaption>After: one brand colour, clearer hierarchy, the analysis panel stands apart.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 8. Testing and results -->
+      <section class="cs-section reveal">
+        <span class="num">Testing and results</span>
+        <h2>Built, tested and live</h2>
+        <p>I built Kandid end to end with an AI coding tool (Claude Code), working in small reviewed pieces with automated checks on every change. That let me test the design against real behaviour, not just a prototype.</p>
+        <div class="stats">
+          <div><strong>5,000</strong><span>CVs in one upload (PDF, Word, scanned)</span></div>
+          <div><strong>100%</strong><span>of key fields read correctly on 24 labelled test CVs</span></div>
+          <div><strong>0.99</strong><span>skills accuracy score on the same CVs</span></div>
+          <div><strong>390 px</strong><span>phone width tested in every key journey, with accessibility checks</span></div>
+        </div>
+        <ul>
+          <li>Five key journeys run automatically on desktop and phone, including accessibility checks, every time the code changes.</li>
+          <li>Privacy tools in line with the Nigeria Data Protection Act 2023: consent records, retention limits, export and erase.</li>
+          <li>Invite-only team access with three roles, each seeing only what they need.</li>
+        </ul>
+        <p class="todo">Add feedback from anyone who tried the live demo (for example the reviewers you invited): what they did, what confused them, what you changed.</p>
+      </section>
+
+      <!-- 9. What I'd do next -->
+      <section class="cs-section reveal">
+        <span class="num">What I'd do next</span>
+        <h2>Next steps</h2>
+        <ul>
+          <li>Watch three recruiters screen a real job in Kandid and time it against their usual process.</li>
+          <li>Let teams edit the skills vocabulary, so related skills match their industry.</li>
+          <li>Improve reading of scanned CVs, which still need extra software on the server.</li>
+        </ul>
+        <p><strong>What I learned:</strong> explainability is a design problem before it's an AI problem. The hardest part was deciding what evidence to show and how little of it a busy recruiter needs.</p>
+      </section>
+
+      <div class="next">
+        <div>
+          <span>Next case study</span>
+          <h2>ReLeaf</h2>
+        </div>
+        <a class="btn btn-dark" href="releaf.html">Read ReLeaf <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="page-footer" id="contact">
+    <div class="inner">
+      <div class="actions">
+        <a class="btn btn-dark" href="../cv/Andrew-Onyegbule-CV.pdf">Resume</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/your-profile" rel="noopener">LinkedIn</a>
+      </div>
+      <p style="margin:0">✉ <a href="mailto:your-email@example.com">your-email@example.com</a> · © <span data-year>2026</span> Andrew Onyegbule</p>
+    </div>
+  </footer>
+  <a class="to-top" href="#main" aria-label="Back to top">↑</a>
+  <script src="../js/site.js" defer></script>
+</body>
+</html>
